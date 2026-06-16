@@ -1,0 +1,65 @@
+/* Estilos generales */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #336;
+}
+
+
+/* Encabezado */
+header {
+    background-color: #6a0dad;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Menú de navegación */
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+
+nav ul li a:hover {
+    color: #ffd700;
+}
+
+
+/* Secciones */
+section {
+    padding: 20px;
+    margin: 15px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+/* Títulos */
+h1, h2 {
+    text-align: center;
+}
+
+/* Lista de servicios */
+ol {
+    padding-left: 40px;
+}
+
+/* Footer */
+footer {
+    background-color: #336;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
